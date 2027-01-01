@@ -1,8 +1,8 @@
 {
-  "name": "@xeumingproject/beilyss",
+  "name": "@KaizennTzyy/bail",
   "type": "module",
   "version": "2.0.1",
-  "description": "Beilyss (XEU MING) - WhatsApp Web library for Node.js, based on Baileys.",
+  "description": "Beilyss (KAIZEN) - WhatsApp Web library for Node.js, based on Baileys.",
   "keywords": [
     "poucode",
     "baileys",
@@ -17,15 +17,15 @@
     "markdown",
     "genai"
   ],
-  "homepage": "https://github.com/xeumingproject/beilyss",
+  "homepage": "https://github.com/KaizennTzyy/bail",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xeumingproject/beilyss.git"
+    "url": "git+https://github.com/KaizennTzyy/bail.git"
   },
   "license": "MIT",
   "author": {
-    "name": "@xeumingproject",
-    "url": "https://github.com/xeumingproject"
+    "name": "@KaizennTzyy",
+    "url": "https://github.com/KaizennTzyy"
   },
   "main": "lib/index.js",
   "module": "lib/index.js",
