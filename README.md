@@ -7,7 +7,7 @@
 <div align='center'>Beilyss (XEU MING)</div>
 
 <p align="center">
-  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/zpmk7pic40.jpg" width="180" alt="Beilyss (XEU MING)"/>
+  <img src="https://files.catbox.moe/xq1lv8.jpg" width="180" alt="Beilyss (KAIZEN)"/>
 </p>
 
 ---
@@ -17,7 +17,7 @@
 ![source](https://img.shields.io/badge/source-GitHub-black.svg)
 ![node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)
 
-Pustaka WebSockets untuk berinteraksi dengan WhatsApp Web, dikelola dengan merek Beilyss (XEU MING).
+Pustaka WebSockets untuk berinteraksi dengan WhatsApp Web, dikelola dengan merek Beilyss (KAIZEN).
 Proyek ini merupakan fork yang dibangun di atas Baileys oleh WhiskeySockets.
 
 </div>
@@ -49,20 +49,20 @@ Membutuhkan Node.js 20+ (paket ini hanya ESM; lihat [Impor](#impor)).
 Dari npm registry (setelah dipublikasikan):
 
 ```bash
-npm install @xeumingproject/beilyss
+npm install @KaizennTzyy/bail
 ```
 
 Langsung dari GitHub:
 
 ```bash
-npm install github:Beilyss (XEU MING)/Baileys
+npm install github:Beilyss (KAIZEN)/Baileys
 ```
 
 Atau tambahkan ke package.json secara manual:
 
 ```json
 "dependencies": {
-  "@xeumingproject/beilyss": "latest"
+  "@KaizennTzyy/bail": "latest"
 }
 ```
 
@@ -72,7 +72,7 @@ mengarah ke fork ini:
 
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "npm:@xeumingproject/beilyss"
+  "@whiskeysockets/baileys": "npm:@KaizennTzyy/bail"
 }
 ```
 
@@ -82,7 +82,7 @@ mengarahkannya ke fork ini di balik layar.
 Kamu juga bisa pin ke branch atau commit tertentu:
 
 ```bash
-npm install github:Beilyss (XEU MING)/Baileys#main
+npm install github:Beilyss (KAIZEN)/Baileys#main
 ```
 
 ---
@@ -92,7 +92,7 @@ Impor
 ESM (berfungsi di semua versi Node.js yang didukung):
 
 ```javascript
-import makeWASocket, { Browsers, DisconnectReason } from '@xeumingproject/beilyss';
+import makeWASocket, { Browsers, DisconnectReason } from '@KaizennTzyy/bail';
 ```
 
 CommonJS: paket ini hanya ESM, jadi require() hanya berfungsi di Node.js 22.12+ atau 20.19+
@@ -101,7 +101,7 @@ CommonJS: paket ini hanya ESM, jadi require() hanya berfungsi di Node.js 22.12+ 
 ```javascript
 const {
   default: makeWASocket,
-} = require('@xeumingproject/beilyss');
+} = require('@KaizennTzyy/bail');
 ```
 
 ---
@@ -114,7 +114,7 @@ Dengan QR Code
 const {
   default: makeWASocket,
   Browsers
-} = require('@xeumingproject/beilyss');
+} = require('@KaizennTzyy/bail');
 
 const client = makeWASocket({
   browser: Browsers.grenxkontlv2('Chrome')
@@ -133,7 +133,7 @@ const {
   default: makeWASocket,
   fetchLatestWAWebVersion,
   Browsers
-} = require('@xeumingproject/beilyss');
+} = require('@KaizennTzyy/bail');
 
 async function start() {
   const { version } = await fetchLatestWAWebVersion();
@@ -272,7 +272,7 @@ Menyimpan Data
 const {
   default: makeWASocket,
   makeInMemoryStore
-} = require('@xeumingproject/beilyss');
+} = require('@KaizennTzyy/bail');
 const pino = require('pino');
 
 const store = makeInMemoryStore({
@@ -305,19 +305,19 @@ mengirim dari aplikasi WhatsApp resmi.
 
 ```javascript
 await client.relayMessage(m.chat, {
-  conversation: "Hello from Beilyss (XEU MING)"
+  conversation: "Hello from Beilyss (KAIZEN)"
 }, {
   noSelfSync: true
 });
 
 await client.relayMessage(m.chat, {
-  conversation: "Hello from Beilyss (XEU MING)"
+  conversation: "Hello from Beilyss (KAIZEN)"
 }, {
   noSelfSync: false
 });
 
 await client.sendMessage(m.chat, {
-  text: "Hello from Beilyss (XEU MING)"
+  text: "Hello from Beilyss (KAIZEN)"
 }, {
   noSelfSync: true
 });
@@ -574,7 +574,7 @@ await client.statusMention(m.chat, {
 
 Fitur Gabungan (1.1.0)
 
-Beilyss (XEU MING) 1.1.0 menggabungkan lapisan tambahan dari fork wbails di atas inti Beilyss (XEU MING):
+Beilyss (KAIZEN) 1.1.0 menggabungkan lapisan tambahan dari fork wbails di atas inti Beilyss (KAIZEN):
 
 · Lapisan privasi, interop, GraphQL/Wamo, dan message-builder sock.* (lihat
 lib/Socket/privacy.js, interop.js, graphql.js, message-builder.js).
@@ -611,7 +611,7 @@ melempar 421 alih-alih diam-diam melaporkan sukses.
 
 Kredit
 
-Beilyss (XEU MING) adalah fork dari Baileys, yang awalnya dibuat oleh
+Beilyss (KAIZEN) adalah fork dari Baileys, yang awalnya dibuat oleh
 Adhiraj Singh dan dikelola oleh komunitas WhiskeySockets.
 Semua kredit untuk implementasi protokol dasar diberikan kepada penulis dan kontributor asli.
 Lihat LICENSE untuk teks lisensi lengkap dan pemberitahuan hak cipta.
@@ -664,7 +664,7 @@ secara persisten; daftarkan kembali aturan saat aplikasi dijalankan.
 
 ## Rich Interactive Messages (GrenX)
 
-Beilyss (XEU MING) menyediakan helper pembuat native-flow WhatsApp dan method pengiriman langsung pada socket. Native-flow dikirim melalui jalur `relayMessage` milik socket, bukan hanya mengembalikan object payload.
+Beilyss (KAIZEN) menyediakan helper pembuat native-flow WhatsApp dan method pengiriman langsung pada socket. Native-flow dikirim melalui jalur `relayMessage` milik socket, bukan hanya mengembalikan object payload.
 
 ```js
 import makeWASocket from '@poucode/baileys'
