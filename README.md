@@ -4,7 +4,7 @@
   </video>
 </div>
 
-<div align='center'>Beilyss (XEU MING)</div>
+<div align='center'>Beilyss (KAIZEN)</div>
 
 <p align="center">
   <img src="https://files.catbox.moe/xq1lv8.jpg" width="180" alt="Beilyss (KAIZEN)"/>
